@@ -24,6 +24,7 @@ jobs:
           mkdir -p _site
           cat site.part-aa site.part-ab site.part-ac site.part-ad | tar -xz -C _site
           test -s _site/index.html
+          cp gravity.html _site/gravity.html
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
